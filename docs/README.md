@@ -9,6 +9,7 @@
 | [`main_c_overview.md`](main_c_overview.md) | Аппаратные узлы STM32F722RE, приоритеты `NVIC`, тайминг кадра `TSL1401CL` (`~103 мкс`), `O(1)`-конвейер обработки, карта EEPROM и диспетчер калибровки |
 | [`angle_math_and_calibration.md`](angle_math_and_calibration.md) | Геометрия 144-секторного диска, двухреперный фильтр префиксных сумм, табличное декодирование и `Chase-1`, ядро `BR4_C`, временна́я синхронизация `age_us -> t_snap`, полуразность противоположных головок и 4 этапа самокалибровки |
 | [`modbus_rtu.md`](modbus_rtu.md) | Протокол RS-485 / Modbus RTU (`230400 8E1`), карта регистров `SNAP` и `LIVE`, конечные автоматы `poll` и `calib`, ограничения страничной записи EEPROM и набор хост-тестов |
+| [`calibration_process.md`](calibration_process.md) | Реализованный процесс калибровки по исходному коду: оркестрация на мастере ESP32 (ядера, очередь, `workflow`), процессы на головке STM32 (путь команды, конвейер кадра, автоматы `angk_cal`/`offset_cal`/`angtab_cal`, EEPROM) и состав данных шины `головка ↔ ESP32` |
 | [`../esp32_master/README.md`](../esp32_master/README.md) | Команды консоли мастера ESP32 (`scan`, `poll`, `calib`, `next`, `stop`), распиновка и формат строк `DATA` |
 
 ---
